@@ -1,5 +1,9 @@
 # LockSleep 1.3 для macOS
 
+**Русский** · [English](./README.en.md)
+
+LockSleep puts all connected displays to sleep when you lock your Mac. [Read the installation guide in English →](./README.en.md)
+
 **Нажмите ⌃ Control + ⌘ Command + Q и уходите от стола.** Mac заблокируется, а через 0,85 секунды LockSleep отправит все подключённые мониторы в режим ожидания.
 
 Утилита пригодится, если к Mac mini подключено несколько мониторов и на ночь вы оставляете компьютер работать. Например, на нём запущен Home Assistant, идёт загрузка файлов или рендерится видео. Экраны можно погасить сразу, не дожидаясь таймера и не выключая каждый монитор вручную.
